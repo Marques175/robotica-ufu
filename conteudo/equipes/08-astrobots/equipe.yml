@@ -1,0 +1,33 @@
+# Ficha da AstroBots
+# O artigo do projeto so informa a escola, a cidade e o ano de criacao.
+# O resto precisa vir da propria equipe.
+exemplo: true
+
+nome: AstroBots
+categoria: ""
+escola: Escola Estadual Melo Viana
+cidade: Monte Carmelo — MG
+lema: A única equipe do projeto fora de Uberlândia.
+fundacao: 2026
+
+cor: "#4338ca"
+
+estudantes: ""
+
+supervisao: []
+
+descricao: |
+  A AstroBots é a única equipe do projeto fora de Uberlândia. Foi criada em 2026
+  na Escola Estadual Melo Viana, em **Monte Carmelo**, sob a supervisão de um
+  professor do IME/UFU no Campus Monte Carmelo.
+
+  > Conte aqui como a equipe se organiza, em que categoria do Torneio Brasil de
+  > Robótica ela compete e o que está construindo.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas: []
+publicacoes: []
+patrocinadores: []

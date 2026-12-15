@@ -1,0 +1,149 @@
+# Ficha do site inteiro.
+# Use espacos para indentar (nunca TAB) e deixe um espaco depois dos dois-pontos.
+#
+# Preenchido a partir de dois textos do projeto. Reveja tudo antes de publicar:
+# o que veio de artigo academico precisa de ajuste de tom para virar texto de site.
+exemplo: true
+
+nome: Robótica UFU
+titulo: Robótica na escola pública
+universidade: Universidade Federal de Uberlândia
+
+# Frase do topo da pagina inicial.
+chamada: >-
+  Nove equipes de robótica em escolas públicas de Minas Gerais, montadas e
+  treinadas por professores e graduandos da UFU para o Torneio Brasil de Robótica.
+
+descricao: >-
+  Projeto de extensão Robótica: Ensino e Pesquisa, do Instituto de Matemática e
+  Estatística da UFU. Nove equipes de estudantes da educação básica, seus
+  trabalhos no Torneio Brasil de Robótica e como participar.
+
+cor: "#2742d8"
+
+# Os numeros que aparecem na pagina inicial. Escreva do jeito que quiser mostrar.
+# Se apagar esta lista, o site conta sozinho as equipes, instituicoes e conquistas.
+numeros:
+  - valor: "9"
+    rotulo: equipes
+  - valor: "100+"
+    rotulo: crianças atendidas
+  - valor: "6"
+    rotulo: instituições
+  - valor: "2017"
+    rotulo: desde
+
+# Aparece ao lado da grade de equipes, na pagina inicial.
+sobre_resumo: >-
+  Começou em 2017 com uma equipe só. Hoje são nove, em seis instituições, e mais de
+  100 crianças e adolescentes já passaram pelo projeto.
+
+sobre: |
+  ## O que é o projeto
+
+  **Robótica: Ensino e Pesquisa** é um projeto de extensão do Instituto de
+  Matemática e Estatística da Universidade Federal de Uberlândia (IME/UFU),
+  registrado no SIEX/UFU sob o número 28884. Ele usa a robótica educacional para
+  aproximar estudantes de escolas públicas da Matemática, da universidade e das
+  demais áreas de ciência e tecnologia.
+
+  As atividades reúnem programação, projeto e construção de robôs, pesquisa
+  científica e participação no Torneio Brasil de Robótica. Nos encontros, as
+  equipes trabalham com kits LEGO SPIKE Prime e com o GeoGebra, o Scratch e o
+  Blockly Games, usados para construir lógica de programação e para dar forma
+  visual a conceitos como ângulo, coordenada e rotação.
+
+  ## Como começou
+
+  O projeto nasceu em 2017, na Igreja Evangélica Sal da Terra Centroeste, com uma
+  única equipe: a Pão de Queijo. Até 2022 funcionou assim, sem vínculo
+  institucional formal. Em 2023 foi registrado no SIEX/UFU. Em 2024, com apoio da
+  PROEXC/UFU, ganhou uma segunda equipe, na Escola Estadual Hercília Martins
+  Rezende — que naquele ano foi a única escola pública entre as 46 equipes da
+  etapa regional do torneio.
+
+  Em 2025 o projeto foi contemplado no edital FAPEMIG nº 13/2024 (proposta
+  APQ-06634-24). O recurso comprou mesas de treino, computadores e kits LEGO SPIKE
+  Prime, e permitiu abrir três equipes novas. Em 2026, com o Programa de Extensão
+  Integração UFU/Comunidade (PEIC), vieram mais quatro.
+
+  ## Meninas na robótica
+
+  Duas das nove equipes — Powerbots e Elektrabots — são formadas exclusivamente
+  por meninas. A escolha responde a um desequilíbrio conhecido: a participação
+  feminina nas áreas de ciência, tecnologia, engenharia e matemática continua
+  menor que a masculina em vários países, como aponta a UNESCO.
+
+  ## Inclusão
+
+  O projeto trabalha com estudantes com diferentes necessidades educacionais,
+  incluindo crianças com Transtorno do Espectro Autista, e conta com pessoas
+  neurodivergentes na condução das atividades. A seleção dos integrantes de cada
+  equipe é feita pelas próprias escolas parceiras.
+
+  ## Para empresas e instituições
+
+  Apoiar o projeto é financiar kit, mesa de treino e transporte para equipes que,
+  na maioria, nunca tinham encostado num robô antes de entrar aqui. Fale com a
+  coordenação pelo e-mail abaixo.
+
+# Quem coordena o projeto. Estas sao pessoas adultas e os dados sao institucionais.
+coordenacao:
+  - Fábio José Bertoloto - Coordenação, IME/UFU
+  - Alonso Sepúlveda Castellanos - IME/UFU
+  - Francielle Rodrigues de Castro Coelho - IME/UFU
+  - Ligia Laís Fêmina - IME/UFU
+  - Ariosvaldo Marques Jatobá - IME/UFU
+
+redes:
+  instagram: ""
+  youtube: ""
+  email: bertoloto@ufu.br
+
+contato:
+  email: bertoloto@ufu.br
+  endereco: IME/UFU — Campus Santa Mônica, Av. João Naves de Ávila 2121, Uberlândia — MG
+
+# Trabalhos do projeto. Os PDFs vao na pasta conteudo/publicacoes/.
+publicacoes:
+  - titulo: "Robótica na escola pública: experiências e resultados no Torneio Brasil de Robótica"
+    autores: "Bertoloto, F. J.; Castellanos, A. S.; Coelho, F. R. C.; Fêmina, L. L.; Jatobá, A. M."
+    veiculo: Cadernos da Fucamp
+    tipo: Artigo original
+    ano: 2026
+    link: ""
+  - titulo: "Trajetória da Equipe de Robótica Powerbots: meninas de escola estadual no Torneio Brasil de Robótica"
+    autores: "Bertoloto, F. J.; Coelho, F. R. C.; Jatobá, A. M."
+    veiculo: Confira o veículo e o ano antes de publicar
+    tipo: Artigo
+    ano: 2026
+    link: ""
+  - titulo: "Mérito Científico: relacionando Robótica com a Proteção dos Ecossistemas Brasileiros"
+    veiculo: II Mostra Extensionista do IME/UFU
+    tipo: Resumo
+    ano: 2025
+  - titulo: "Da pesquisa à extensão: o uso do Scratch para criar um jogo sobre o coral-sol no Torneio Brasil de Robótica"
+    veiculo: II Mostra Extensionista do IME/UFU
+    tipo: Resumo
+    ano: 2025
+  - titulo: Programação de um Robô para o Torneio Brasil de Robótica (TBR)
+    veiculo: 1ª Feira de Matemática da Educação Básica (FEMEB/UFU)
+    tipo: Resumo — autoria de estudantes da E. E. Hercília Martins Rezende
+    ano: 2025
+  - titulo: "Princípios de Robótica: Participação no Torneio Brasil de Robótica"
+    veiculo: 1ª Feira de Matemática da Educação Básica (FEMEB/UFU)
+    tipo: Resumo — 1º lugar entre os 29 trabalhos avaliados
+    ano: 2025
+
+# Endereco publico do site. Preencha depois de publicar.
+url_site: ""
+url_base: ""
+
+# Quem financia e apoia. Os logos vao em conteudo/patrocinadores/.
+patrocinadores:
+  - nome: FAPEMIG
+    site: https://fapemig.br
+  - nome: PROEXC/UFU
+    site: https://www.proexc.ufu.br
+  - nome: IME/UFU
+    site: https://www.ime.ufu.br

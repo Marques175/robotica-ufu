@@ -1,0 +1,14 @@
+ANTES DE SUBIR QUALQUER FOTO: confirme que a escola tem a autorização
+de uso de imagem assinada pelos responsáveis de cada criança que apareça
+reconhecível. O site é público. Na dúvida, prefira foto de conjunto, de costas,
+de longe, ou focada no robô e nas mãos.
+
+Qualquer imagem colocada aqui entra na galeria da equipe,
+em ordem alfabética do nome do arquivo.
+
+Para controlar a ordem, comece o nome com um número:
+    01_pit.jpg
+    02_bancada.jpg
+
+O site reduz e converte as imagens sozinho, então pode jogar a foto
+original do celular aqui sem medo.

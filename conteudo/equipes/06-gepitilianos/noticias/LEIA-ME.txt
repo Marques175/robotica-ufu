@@ -1,0 +1,16 @@
+Um arquivo .md por post, com a data no começo do nome:
+
+    2026-03-10-vitoria-na-winter-challenge.md
+
+Dentro do arquivo:
+
+    ---
+    titulo: Vitória na Winter Challenge
+    data: 2026-03-10
+    resumo: Uma frase que aparece na lista de notícias.
+    ---
+
+    O texto do post vai aqui.
+
+A foto do post usa o mesmo nome do arquivo:
+    2026-03-10-vitoria-na-winter-challenge.jpg

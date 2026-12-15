@@ -1,0 +1,18 @@
+IMPORTANTE: esta pasta é SÓ para pessoas adultas — professores,
+graduandos e voluntários que acompanham a equipe, e apenas quem concordou
+em aparecer no site.
+
+NÃO coloque aqui fotos de estudantes. Os integrantes das equipes são crianças
+e adolescentes, e o site é público. Para dizer quantos são, use o campo
+"estudantes:" no equipe.yml, sem nomes.
+
+Uma foto por pessoa, nomeada assim:
+
+    Nome Sobrenome - Função.jpg
+
+Exemplos:
+    Nome Sobrenome - Professora responsável.jpg
+    02_Nome Sobrenome - Graduando em Matemática.png   (o "02_" só ordena)
+
+As fotos são recortadas em quadrado automaticamente, então centralize o rosto.
+Qualquer tamanho serve: o site gera as versões reduzidas sozinho.

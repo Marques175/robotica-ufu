@@ -1,0 +1,33 @@
+# Ficha da MatrixBots
+# O artigo do projeto informa escola, ano de criacao e categoria.
+# O resto precisa vir da propria equipe.
+exemplo: true
+
+nome: MatrixBots
+categoria: Middle 2 — TBR
+escola: Escola Estadual Hercília Martins Rezende
+cidade: Uberlândia — MG
+lema: ""
+fundacao: 2026
+
+cor: "#16a34a"
+
+estudantes: ""
+
+supervisao: []
+
+descricao: |
+  A MatrixBots foi criada em 2026 e é a terceira equipe do projeto na Escola
+  Estadual Hercília Martins Rezende, ao lado da One Piece e da Powerbots. Ela
+  compete na categoria **Middle 2**, de 12 a 15 anos — até aqui, só a Carneiro
+  Mecânico tinha disputado essa faixa.
+
+  > Conte aqui como a equipe se organiza e o que está construindo.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas: []
+publicacoes: []
+patrocinadores: []

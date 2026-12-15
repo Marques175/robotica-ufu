@@ -1,0 +1,35 @@
+Um arquivo .md por robô OU por pesquisa de Mérito Científico.
+Comece copiando um dos modelos abaixo para um arquivo novo.
+
+Para um robô, por exemplo "zoro.md":
+
+    ---
+    nome: Zoro
+    tipo: Robô de missões — LEGO SPIKE Prime
+    ano: 2026
+    status: Em uso
+    specs:
+      Kit: LEGO SPIKE Prime
+      Programação: Aplicativo oficial, em blocos
+      Sensores: Cor e distância
+    ---
+
+    Como a equipe montou, o que o robô resolve na mesa e o que mudou
+    de uma temporada para outra.
+
+Para uma pesquisa, por exemplo "2026-tema-da-pesquisa.md":
+
+    ---
+    nome: Nome curto da pesquisa
+    tipo: Mérito Científico — TBR 2026
+    ano: 2026
+    specs:
+      Tema do torneio: (o tema daquele ano)
+      Recorte da categoria: (o recorte da Middle 1 ou Middle 2)
+    ---
+
+    O que a equipe investigou, o que descobriu e o que propôs.
+
+As fotos entram nesta mesma pasta, com o mesmo nome do arquivo .md:
+    zoro.jpg        (vira a foto principal)
+    zoro-2.jpg      (entram na galeria do projeto)

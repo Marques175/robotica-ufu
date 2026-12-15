@@ -1,0 +1,37 @@
+# Ficha da Elektrabots
+# O artigo do projeto informa o local, o ano de criacao e que a equipe e so de meninas.
+# O resto precisa vir da propria equipe.
+exemplo: true
+
+nome: Elektrabots
+categoria: ""
+escola: Igreja Cristã Sal da Terra Centroeste
+cidade: Uberlândia — MG
+lema: Equipe formada só por meninas.
+fundacao: 2026
+
+cor: "#c026d3"
+
+estudantes: ""
+
+supervisao: []
+
+descricao: |
+  A Elektrabots foi criada em 2026 na Igreja Cristã Sal da Terra Centroeste — o
+  mesmo lugar onde o projeto começou, em 2017, com a Pão de Queijo. A
+  coordenação é feita por membros da igreja junto com um professor de matemática
+  da UFU.
+
+  É a segunda equipe do projeto formada **exclusivamente por meninas**, ao lado
+  da Powerbots.
+
+  > Conte aqui como a equipe se organiza, em que categoria do Torneio Brasil de
+  > Robótica ela compete e o que está construindo.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas: []
+publicacoes: []
+patrocinadores: []

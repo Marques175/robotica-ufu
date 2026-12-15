@@ -1,0 +1,10 @@
+Um arquivo de imagem por patrocinador. O nome do arquivo vira o
+nome que aparece no site:
+
+    Empresa Exemplo.png
+    Metalúrgica Silva.svg
+
+Para que o logo vire link, acrescente o patrocinador em "patrocinadores:"
+no equipe.yml com o mesmo nome e o endereço do site.
+
+PNG com fundo transparente fica melhor.

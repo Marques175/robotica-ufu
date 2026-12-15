@@ -1,0 +1,54 @@
+# Ficha da Pão de Queijo
+# Preenchido a partir do artigo "Robótica na escola pública" (Cadernos da Fucamp).
+# Reveja antes de publicar e troque "exemplo" para false.
+exemplo: true
+
+nome: Pão de Queijo
+categoria: Middle 1 — TBR
+escola: Igreja Evangélica Sal da Terra Centroeste
+cidade: Uberlândia — MG
+lema: A primeira de todas.
+fundacao: 2017
+
+cor: "#e0a500"
+
+# Confira o numero: o projeto trabalha com ate dez estudantes por equipe.
+# Nunca coloque nome ou foto de estudante aqui — sao criancas e o site e publico.
+estudantes: 10 estudantes de 10 a 12 anos
+
+# Quem acompanha a equipe. Pessoas adultas: docentes, graduandos, voluntarios.
+supervisao: []
+# supervisao:
+#   - Nome Sobrenome - Professor responsável
+#   - Nome Sobrenome - Graduando em Matemática
+
+descricao: |
+  A Pão de Queijo é a equipe mais antiga do projeto. Ela nasceu em 2017, na
+  Igreja Evangélica Sal da Terra Centroeste, quando a iniciativa ainda era um
+  grupo só, sem vínculo formal com a universidade. Até 2023 foi a única equipe
+  em atividade — tudo o que o projeto virou depois começou nesta bancada.
+
+  Em 2025 a equipe teve seu melhor ano: **primeiro lugar em Mérito Científico**
+  na etapa regional e **segundo lugar na classificação geral** da etapa nacional
+  do Torneio Brasil de Robótica, entre 34 equipes da categoria Middle 1.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas:
+  - ano: 2025
+    evento: Torneio Brasil de Robótica — etapa nacional
+    local: Belo Horizonte, MG
+    resultado: 2º lugar na classificação geral (Middle 1, entre 34 equipes)
+  - ano: 2025
+    evento: Torneio Brasil de Robótica — etapa regional
+    local: Uberlândia, MG
+    resultado: 1º lugar em Mérito Científico (Middle 1)
+  - ano: 2024
+    evento: Torneio Brasil de Robótica — etapa regional Triângulo Mineiro
+    local: Uberlândia, MG
+    resultado: Participação (Middle 1, entre 46 equipes)
+
+publicacoes: []
+patrocinadores: []

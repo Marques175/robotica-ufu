@@ -1,0 +1,34 @@
+# Ficha da Carneiro Mecânico
+# Preenchido a partir do artigo "Robótica na escola pública" (Cadernos da Fucamp).
+exemplo: true
+
+nome: Carneiro Mecânico
+categoria: Middle 2 — TBR
+escola: Escola Estadual Clarimundo Carneiro
+cidade: Uberlândia — MG
+lema: A primeira equipe do projeto na categoria Middle 2.
+fundacao: 2025
+
+cor: "#7c3aed"
+
+estudantes: 10 estudantes de 12 a 15 anos
+
+supervisao: []
+
+descricao: |
+  A Carneiro Mecânico foi criada em 2025 na Escola Estadual Clarimundo Carneiro,
+  junto com a Smarts, com os equipamentos viabilizados pelo apoio da FAPEMIG.
+
+  É a equipe mais velha do projeto em idade: foi a primeira a competir na
+  categoria **Middle 2**, de 12 a 15 anos, enquanto as demais disputavam a
+  Middle 1. Isso significa um recorte de pesquisa próprio e missões mais
+  exigentes na mesa.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas: []
+
+publicacoes: []
+patrocinadores: []

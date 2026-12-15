@@ -1,0 +1,48 @@
+# Ficha da Smarts
+# Preenchido a partir do artigo "Robótica na escola pública" (Cadernos da Fucamp).
+exemplo: true
+
+nome: Smarts
+categoria: Middle 1 — TBR
+escola: Escola Estadual Clarimundo Carneiro
+cidade: Uberlândia — MG
+lema: 1º lugar no Desafio Prático da etapa nacional de 2025.
+fundacao: 2025
+
+cor: "#e4572e"
+
+estudantes: 10 estudantes de 10 a 12 anos
+
+supervisao: []
+
+descricao: |
+  A Smarts foi criada em 2025 na Escola Estadual Clarimundo Carneiro, no bairro
+  Martins, com os equipamentos comprados pelo projeto com o apoio da FAPEMIG —
+  mesas de treino, computadores e kits LEGO SPIKE Prime.
+
+  Já no primeiro ano a equipe chegou à etapa nacional do Torneio Brasil de
+  Robótica e terminou em **terceiro lugar na classificação geral** da categoria
+  Middle 1, entre 34 equipes. No **Desafio Prático**, a prova em que o robô
+  executa as missões na mesa, a Smarts fez a **maior pontuação de toda a
+  categoria**.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas:
+  - ano: 2025
+    evento: Torneio Brasil de Robótica — etapa nacional
+    local: Belo Horizonte, MG
+    resultado: 1º lugar no Desafio Prático (Middle 1) — maior pontuação da categoria
+  - ano: 2025
+    evento: Torneio Brasil de Robótica — etapa nacional
+    local: Belo Horizonte, MG
+    resultado: 3º lugar na classificação geral (Middle 1, entre 34 equipes)
+  - ano: 2025
+    evento: Torneio Brasil de Robótica — etapa regional
+    local: Uberlândia, MG
+    resultado: 6º lugar (Middle 1, entre 13 equipes)
+
+publicacoes: []
+patrocinadores: []

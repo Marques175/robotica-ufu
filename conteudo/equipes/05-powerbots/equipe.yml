@@ -1,0 +1,59 @@
+# Ficha da Powerbots
+# Preenchido a partir do artigo "Trajetoria da Equipe de Robotica Powerbots" e do
+# artigo "Robotica na escola publica". ATENCAO: os dois textos divergem sobre a
+# colocacao na etapa regional de 2025 (6o ou 7o lugar). Confirme antes de publicar.
+exemplo: true
+
+nome: Powerbots
+categoria: Middle 1 — TBR
+escola: Escola Estadual Hercília Martins Rezende
+cidade: Uberlândia — MG
+lema: Equipe formada só por meninas.
+fundacao: 2025
+
+cor: "#d6336c"
+
+estudantes: 10 alunas do 5º e 6º ano
+
+supervisao: []
+
+descricao: |
+  A Powerbots é formada **exclusivamente por meninas** — dez alunas do 5º e 6º
+  ano da Escola Estadual Hercília Martins Rezende. A equipe foi criada em 2025,
+  dentro do compromisso do projeto com a participação feminina em ciência,
+  tecnologia, engenharia e matemática, áreas em que a presença de mulheres ainda
+  é menor que a de homens em vários países.
+
+  A estreia no Torneio Brasil de Robótica foi no mesmo ano. O projeto científico
+  tratou do **coral-sol**, uma espécie invasora que sufoca os corais nativos do
+  litoral brasileiro, e rendeu três frentes de trabalho bem diferentes: a
+  pesquisa em si, um jogo educativo feito no Scratch e a concepção de um robô
+  subaquático de monitoramento.
+
+  O começo não foi simples. As alunas enfrentaram dificuldade com as ferramentas
+  digitais e com a escrita do texto científico — e mesmo assim chegaram à etapa
+  nacional, terminando em oitavo lugar entre 34 equipes da categoria.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas:
+  - ano: 2025
+    evento: Torneio Brasil de Robótica — etapa nacional
+    local: Belo Horizonte, MG
+    resultado: 8º lugar na classificação geral (Middle 1, entre 34 equipes)
+  - ano: 2025
+    evento: Torneio Brasil de Robótica — etapa regional
+    local: Uberlândia, MG
+    resultado: 6º lugar (Middle 1) — confirmar, um dos artigos registra 7º
+
+publicacoes:
+  - titulo: "Trajetória da Equipe de Robótica Powerbots: meninas de escola estadual no Torneio Brasil de Robótica"
+    autores: "Bertoloto, F. J.; Coelho, F. R. C.; Jatobá, A. M."
+    veiculo: Confira o veículo antes de publicar
+    tipo: Artigo
+    ano: 2026
+    link: ""
+
+patrocinadores: []

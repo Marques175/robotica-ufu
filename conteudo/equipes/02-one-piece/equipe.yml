@@ -1,0 +1,40 @@
+# Ficha da One Piece
+# Atencao: voce escreveu "One Pince" na nossa conversa e o artigo diz "One Piece".
+# Confirme qual e a grafia correta e ajuste "nome" e o nome da pasta se precisar.
+exemplo: true
+
+nome: One Piece
+categoria: Middle 1 — TBR
+escola: Escola Estadual Hercília Martins Rezende
+cidade: Uberlândia — MG
+lema: Criada em 2024 como Transformers.
+fundacao: 2024
+
+cor: "#2563eb"
+
+estudantes: 10 estudantes de 10 a 12 anos
+
+supervisao: []
+
+descricao: |
+  A One Piece foi a segunda equipe do projeto e a primeira em escola pública.
+  Nasceu em 2024 na Escola Estadual Hercília Martins Rezende, no bairro Pampulha,
+  com o nome **Transformers** e o apoio da PROEXC/UFU. No ano seguinte adotou o
+  nome atual e batizou de **Zoro** o robô montado para as missões do torneio.
+
+  Na estreia, em 2024, a equipe foi a **única de escola pública entre as 46
+  participantes** da etapa regional do Triângulo Mineiro — fato que virou
+  reportagem na TV Paranaíba e ajudou a abrir caminho para a expansão do projeto.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas:
+  - ano: 2024
+    evento: Torneio Brasil de Robótica — etapa regional Triângulo Mineiro
+    local: Uberlândia, MG
+    resultado: Única equipe de escola pública entre as 46 participantes (Middle 1)
+
+publicacoes: []
+patrocinadores: []

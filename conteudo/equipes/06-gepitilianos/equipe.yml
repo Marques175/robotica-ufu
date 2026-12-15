@@ -1,0 +1,33 @@
+# Ficha da Gepitilianos
+# O artigo do projeto so informa a escola e o ano de criacao.
+# O resto precisa vir da propria equipe.
+exemplo: true
+
+nome: Gepitilianos
+categoria: ""
+escola: Colégio de Aplicação da UFU (CAp/UFU)
+cidade: Uberlândia — MG
+lema: ""
+fundacao: 2026
+
+cor: "#0d9488"
+
+estudantes: ""
+
+supervisao: []
+
+descricao: |
+  A Gepitilianos foi criada em 2026, no Colégio de Aplicação da UFU, em uma das
+  quatro equipes abertas naquele ano com o apoio do Programa de Extensão
+  Integração UFU/Comunidade (PEIC).
+
+  > Conte aqui como a equipe se organiza, em que categoria do Torneio Brasil de
+  > Robótica ela compete e o que está construindo.
+
+redes:
+  instagram: ""
+  email: ""
+
+conquistas: []
+publicacoes: []
+patrocinadores: []

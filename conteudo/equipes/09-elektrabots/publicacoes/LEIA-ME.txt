@@ -1,0 +1,7 @@
+Coloque aqui os PDFs de artigos, resumos e trabalhos acadêmicos.
+
+Para que o trabalho apareça com autores e ano certinhos, cadastre ele
+em "publicacoes:" no equipe.yml e aponte o campo "arquivo:" para o PDF.
+
+Um PDF colocado aqui sem cadastro também aparece na lista, usando o
+nome do arquivo como título.
