@@ -1,0 +1,8 @@
+node_modules/
+_site/
+.cache/
+
+# Lixo de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
