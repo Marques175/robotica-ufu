@@ -141,9 +141,11 @@ url_base: ""
 
 # Quem financia e apoia. Os logos vao em conteudo/patrocinadores/.
 patrocinadores:
-  - nome: FAPEMIG
+  - nome: Fapemig
     site: https://fapemig.br
   - nome: PROEXC/UFU
     site: https://www.proexc.ufu.br
   - nome: IME/UFU
     site: https://www.ime.ufu.br
+  - nome: UFU
+    site: https://ufu.br
