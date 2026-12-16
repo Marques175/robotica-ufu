@@ -143,9 +143,9 @@ url_base: ""
 patrocinadores:
   - nome: FAPEMIG
     site: https://fapemig.br
-  - nome: PROEXC/UFU
+  - nome: PROEXC
     site: https://www.proexc.ufu.br
-  - nome: IME/UFU
+  - nome: IME
     site: https://www.ime.ufu.br
   - nome: UFU
     site: https://ufu.br
