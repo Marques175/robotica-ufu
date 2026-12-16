@@ -1,11 +1,11 @@
 ---
-nome: Trabalho Infantil no meio Artístico 
+nome: Trabalho Infantil no meio Artístico
 tipo: Mérito Científico — TBR 2026
-ano: 2026
+ano: 2025
 specs:
+  Tema do Trabalho: Trabalho Infantil
   Tema do torneio: Educação, Trabalho e Sustentabilidade — ODS
   Recorte da categoria: Contribuir para erradicar o trabalho forçado, acabar com a escravidão moderna e o tráfico de pessoas, e assegurar a proibição e eliminação das piores formas de trabalho infantil, incluindo 
-recrutamento e utilização de crianças-soldado.
   Categoria: Middle 1
 ---
 
