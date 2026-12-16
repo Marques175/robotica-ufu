@@ -18,5 +18,3 @@ touceiras que sufocam a vegetação nativa e são difíceis de remover.
 A pesquisa tratou dos impactos ambientais, das formas de dispersão e das
 estratégias de contenção e controle da espécie.
 
-> Complete com o que a equipe pesquisou e propôs. Este resumo foi reconstruído a
-> partir do artigo do projeto.
