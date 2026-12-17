@@ -59,6 +59,7 @@ lema: "Robótica: a arte de errar rápido"
 | `projetos/` | `zoro.md` + `zoro.jpg` | página do robô ou da pesquisa |
 | `noticias/` | `2026-03-10-titulo.md` | post na lista de notícias |
 | `galeria/` | fotos autorizadas | galeria da equipe |
+| `galeria/Nome do álbum/` | fotos daquela ocasião | um bloco com título próprio |
 | `publicacoes/` | PDFs | lista de publicações |
 | `patrocinadores/` | `Nome da Empresa.png` | faixa de apoio |
 
@@ -169,6 +170,34 @@ O texto do post vai aqui.
 
 A foto do post usa o mesmo nome do arquivo:
 `2026-07-20-classificacao-para-a-etapa-nacional.jpg`.
+
+### Separar a galeria em álbuns
+
+Jogar as fotos direto em `galeria/` continua funcionando. Mas quando elas
+começam a se acumular, dá para separar por ocasião: **cada subpasta de
+`galeria/` vira um álbum**, e o nome da pasta vira o título no site.
+
+```
+galeria/
+├── 01_Final Nacional 2025/
+│   ├── premiacao.jpg
+│   └── torcida.jpg
+├── 02_Etapa Regional 2025/
+│   └── chegada.jpg
+└── Oficina/
+    ├── bancada.jpg
+    └── solda.jpg
+```
+
+Vira três blocos na página, cada um com seu título e sua própria sequência
+quando se clica para ver em tela cheia — as setas andam dentro do álbum, não
+atravessam para o seguinte.
+
+O nome da pasta pode ter maiúsculas, acentos e espaços, exatamente como você
+quer que apareça. O `01_` do começo serve só para ordenar e não aparece.
+
+Fotos deixadas soltas na raiz de `galeria/` continuam valendo: se houver
+álbuns, elas aparecem no fim, sob o título "Outras fotos".
 
 ### Registrar uma conquista
 

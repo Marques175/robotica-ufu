@@ -369,6 +369,52 @@ function lerPatrocinadores(dados, dirEquipe) {
   return [...comLogo, ...semLogo];
 }
 
+/**
+ * A galeria aceita duas formas, e as duas podem conviver:
+ *
+ *   galeria/foto.jpg                       -> fotos soltas, como sempre foi
+ *   galeria/Final Nacional 2025/foto.jpg   -> cada subpasta vira um album
+ *
+ * O nome da pasta e o titulo que aparece no site. Um prefixo numerico
+ * ("01_Final Nacional 2025") so serve para ordenar e nao aparece.
+ */
+function lerGaleria(dirEquipe, nomeEquipe) {
+  const dir = path.join(dirEquipe, 'galeria');
+
+  const albuns = listar(dir)
+    .filter((entrada) => entrada.isDirectory())
+    .map((entrada) => {
+      const titulo = semPrefixoOrdem(entrada.name).replace(/[_]+/g, ' ').trim();
+      return {
+        slug: slug(titulo) || 'album',
+        titulo,
+        ordem: ordemDoPrefixo(entrada.name),
+        imagens: listarImagens(path.join(dir, entrada.name)).map(({ caminho }) =>
+          imagemRef(caminho, `${nomeEquipe} — ${titulo}`)
+        ),
+      };
+    })
+    .filter((album) => album.imagens.length)
+    .sort((a, b) => {
+      if (a.ordem !== b.ordem) return a.ordem - b.ordem;
+      return a.titulo.localeCompare(b.titulo, 'pt-BR');
+    });
+
+  // Fotos soltas na raiz de galeria/ continuam valendo. Sozinhas, sao a galeria
+  // inteira e nem ganham titulo; junto com albuns, ficam por ultimo.
+  const soltas = listarImagens(dir).map(({ caminho }) => imagemRef(caminho, nomeEquipe));
+  if (soltas.length) {
+    albuns.push({
+      slug: 'fotos',
+      titulo: albuns.length ? 'Outras fotos' : '',
+      ordem: Number.POSITIVE_INFINITY,
+      imagens: soltas,
+    });
+  }
+
+  return albuns;
+}
+
 // ----------------------------------------------------------------- equipe
 
 function lerEquipe(dirEquipe) {
@@ -406,7 +452,7 @@ function lerEquipe(dirEquipe) {
     conquistas: lerConquistas(ficha, fichaPath),
     publicacoes: lerPublicacoes(ficha, dirEquipe, fichaPath),
     patrocinadores: lerPatrocinadores(ficha, dirEquipe),
-    galeria: listarImagens(path.join(dirEquipe, 'galeria')).map(({ caminho }) => imagemRef(caminho, nome)),
+    galeria: lerGaleria(dirEquipe, nome),
     ordem: ficha.ordem ?? null,
     exemplo: ficha.exemplo === true,
     url: `/equipes/${s}/`,

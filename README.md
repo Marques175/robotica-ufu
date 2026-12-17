@@ -69,6 +69,7 @@ conteudo/
         ├── projetos/            "zoro.md" + "zoro.jpg" → robô ou pesquisa
         ├── noticias/            "2026-03-10-titulo.md" → post
         ├── galeria/             fotos autorizadas → galeria
+        │   └── Final Nacional/   cada subpasta vira um álbum com título
         ├── publicacoes/         PDFs de artigos e resumos
         └── patrocinadores/      logo de cada apoiador da equipe
 ```
@@ -81,6 +82,8 @@ As regras em uma frase cada:
   dele; `zoro-2.jpg`, `zoro-3.jpg` entram na galeria daquele projeto.
 - **Prefixo numérico só ordena.** `03_Fulana de Tal - Professora.jpg` aparece
   como "Fulana de Tal"; o `03_` serve para controlar a ordem.
+- **Subpasta de `galeria/` vira álbum.** O nome da pasta é o título; fotos
+  soltas na raiz continuam valendo e vão para o fim.
 - **Seção sem conteúdo não aparece.** Uma equipe sem galeria simplesmente não
   mostra a seção de galeria — nada quebra.
 - **Imagem entra como veio do celular.** O gerador reduz, corta e converte para
@@ -146,9 +149,14 @@ de `/equipes/powerbots/`.
 
 ### Sobre o `package-lock.json`
 
-Este projeto é entregue sem lockfile. Rode `npm install` uma vez e **versione o
-`package-lock.json` que aparecer** — a partir daí todo mundo instala exatamente
-as mesmas versões.
+Este projeto é entregue sem lockfile, e por isso o fluxo de publicação **não**
+usa `cache: npm` no passo do Node — esse cache falha se não houver
+`package-lock.json`, e a mensagem de erro não é nada óbvia.
+
+Se quiser builds mais rápidos e instalação reproduzível, rode `npm install` uma
+vez, **versione o `package-lock.json` que aparecer** e só então acrescente
+`cache: npm` de volta em `.github/workflows/publicar.yml`. Uma coisa depende da
+outra: lockfile primeiro, cache depois.
 
 ## Como os líderes atualizam sem mexer em código
 

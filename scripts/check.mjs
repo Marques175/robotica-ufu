@@ -67,7 +67,7 @@ for (const eq of dados.equipes) {
   if (!eq.supervisao.length) pendencia(onde, 'sem "supervisao" — liste quem acompanha a equipe (docentes, graduandos).');
   if (!eq.projetos.length) pendencia(onde, 'sem trabalhos. Crie um arquivo .md dentro de projetos/.');
   if (!eq.redes.length) alerta(onde, 'sem redes sociais no equipe.yml.');
-  if (!eq.galeria.length) alerta(onde, 'galeria vazia — jogue algumas fotos em galeria/.');
+  if (!contarFotos(eq)) alerta(onde, 'galeria vazia — jogue algumas fotos em galeria/.');
 
   // Projetos sem foto
   for (const p of eq.projetos) {
@@ -91,6 +91,11 @@ for (const eq of dados.equipes) {
 
 conferirImagens(CONTEUDO, false);
 
+/** Quantas fotos a equipe tem no total, somando todos os albuns. */
+function contarFotos(eq) {
+  return (eq.galeria ?? []).reduce((n, album) => n + album.imagens.length, 0);
+}
+
 /**
  * O site e publico e as equipes sao formadas por criancas e adolescentes.
  * Estes avisos existem para que ninguem publique rosto ou nome de menor sem querer.
@@ -108,10 +113,10 @@ function conferirImagensDeMenores(eq) {
     );
   }
 
-  if (eq.galeria.length) {
+  if (contarFotos(eq)) {
     alerta(
       `${onde}/galeria`,
-      `${eq.galeria.length} foto(s) na galeria. Confirme que a escola tem autorização de uso de imagem assinada ` +
+      `${contarFotos(eq)} foto(s) na galeria. Confirme que a escola tem autorização de uso de imagem assinada ` +
         'pelos responsáveis de cada criança que aparece reconhecível, e prefira fotos de conjunto, de costas ou focadas no robô.'
     );
   }

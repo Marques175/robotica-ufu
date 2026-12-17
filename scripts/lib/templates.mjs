@@ -538,9 +538,16 @@ export function paginaEquipe(ctx, eq) {
     secoes.push(`<section class="secao" id="galeria">
   <div class="faixa">
     <div class="secao__cabeca"><h2>Galeria</h2></div>
-    <div class="galeria" data-galeria>
-      ${eq.galeriaPronta.map((g) => itemGaleria(ctx, g)).join('\n      ')}
-    </div>
+    ${eq.galeriaPronta
+      .map(
+        (album) => `<div class="album">
+      ${album.titulo ? `<h3 class="album__titulo">${e(album.titulo)}</h3>` : ''}
+      <div class="galeria" data-galeria>
+        ${album.prontas.map((g) => itemGaleria(ctx, g)).join('\n        ')}
+      </div>
+    </div>`
+      )
+      .join('\n    ')}
   </div>
 </section>`);
   }

@@ -50,7 +50,8 @@ export async function construir({ rascunho = false, silencioso = false } = {}) {
   for (const eq of dados.equipes) {
     eq.logoPronta = await midia.preparar(eq.logo, 'logo');
     eq.capaPronta = await midia.preparar(eq.capa, 'capa');
-    eq.galeriaPronta = await midia.prepararLista(eq.galeria, 'foto');
+    for (const album of eq.galeria) album.prontas = await midia.prepararLista(album.imagens, 'foto');
+    eq.galeriaPronta = eq.galeria.filter((album) => album.prontas.length);
     eq.patrocinadoresProntos = await prepararApoio(midia, eq.patrocinadores);
     for (const m of eq.supervisao) m.fotoPronta = await midia.preparar(m.foto, 'retrato');
     for (const p of eq.projetos) p.imagensProntas = await midia.prepararLista(p.imagens, 'foto');

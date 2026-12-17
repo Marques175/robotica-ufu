@@ -479,6 +479,16 @@ html[data-sentido] .equipes-grade .placa { animation: none !important; opacity: 
 /* ============================================================
    Galeria
    ============================================================ */
+.album + .album { margin-top: 2.25rem; }
+.album__titulo {
+  font-size: 1.0625rem; font-weight: 640; margin-bottom: 0.85rem;
+  color: var(--tinta);
+}
+.album__titulo::before {
+  content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 2px;
+  background: var(--equipe); margin-right: 0.5rem; vertical-align: 1px;
+}
+
 .galeria { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
 .galeria button {
   padding: 0; border: 1px solid var(--linha); background: var(--carta-2);

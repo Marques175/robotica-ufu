@@ -222,12 +222,32 @@ de uso de imagem assinada pelos responsáveis de cada criança que apareça
 reconhecível. O site é público. Na dúvida, prefira foto de conjunto, de costas,
 de longe, ou focada no robô e nas mãos.
 
-Qualquer imagem colocada aqui entra na galeria da equipe,
-em ordem alfabética do nome do arquivo.
+Há duas formas de usar esta pasta, e elas podem conviver.
 
-Para controlar a ordem, comece o nome com um número:
+1) SIMPLES — jogue as fotos aqui dentro e pronto:
+       foto-1.jpg
+       foto-2.jpg
+
+2) EM ÁLBUNS — crie uma subpasta para cada ocasião. O nome da
+   pasta vira o título que aparece no site:
+
+       Final Nacional 2025/premiacao.jpg
+       Etapa Regional 2025/chegada.jpg
+       Oficina/bancada.jpg
+
+   Pode escrever o nome da pasta com maiúsculas, acentos e espaços,
+   exatamente como quer ver no site.
+
+Para controlar a ordem (dos álbuns ou das fotos), comece o nome com
+um número e um traço-baixo:
+    01_Final Nacional 2025/
+    02_Etapa Regional 2025/
     01_pit.jpg
-    02_bancada.jpg
+
+O "01_" serve só para ordenar e não aparece no site.
+
+Fotos soltas aqui na raiz, quando existem álbuns, aparecem no fim
+sob o título "Outras fotos".
 
 O site reduz e converte as imagens sozinho, então pode jogar a foto
 original do celular aqui sem medo.
