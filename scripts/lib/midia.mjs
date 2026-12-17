@@ -3,6 +3,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import sharp from 'sharp';
 import { slug, garantirPasta, existe } from './util.mjs';
+import { avisos } from './conteudo.mjs';
 
 const PERFIS = {
   foto: { larguras: [480, 960, 1600], quadrado: false, qualidade: 76 },
@@ -46,12 +47,34 @@ export class Midia {
       return { ...this.cache[chave].resultado, alt: ref.alt || '' };
     }
 
+    // Uma foto corrompida ou vazia nao pode derrubar o site inteiro: vira aviso.
+    if (st.size < 1024) {
+      avisos.push({
+        arquivo: ref.origem,
+        mensagem:
+          `imagem vazia (${st.size} bytes) — foi ignorada. Quase sempre e sinal de que a foto foi ` +
+          'movida pelo GitHub renomeando o caminho: o editor do site so lida com texto e grava a ' +
+          'imagem em branco. Apague este arquivo e envie a foto de novo por ' +
+          '"Add file > Upload files" ja dentro da pasta de destino.',
+      });
+      return null;
+    }
+
     const base = slug(path.basename(ref.origem, path.extname(ref.origem))) || 'imagem';
     const pastaRel = path.join('midia', chave.slice(0, 2));
     garantirPasta(path.join(this.saida, pastaRel));
 
-    const entrada = sharp(ref.origem, { failOn: 'none' }).rotate();
-    const meta = await entrada.metadata();
+    let meta;
+    try {
+      meta = await sharp(ref.origem, { failOn: 'none' }).rotate().metadata();
+    } catch (erro) {
+      avisos.push({
+        arquivo: ref.origem,
+        mensagem: `nao foi possivel ler esta imagem (${erro.message.split('\n')[0]}) — foi ignorada. ` +
+          'Confira se o arquivo abre normalmente no computador e, se abrir, envie de novo.',
+      });
+      return null;
+    }
     const larguraOriginal = meta.width ?? perfil.larguras[0];
     const larguras = [...new Set(perfil.larguras.filter((w) => w <= larguraOriginal))];
     if (larguras.length === 0) larguras.push(Math.min(larguraOriginal, perfil.larguras[0]));
@@ -64,7 +87,15 @@ export class Midia {
       img = perfil.quadrado
         ? img.resize(w, w, { fit: 'cover', position: 'attention' })
         : img.resize({ width: w, withoutEnlargement: true });
-      await img.webp({ quality: perfil.qualidade, effort: 4 }).toFile(path.join(this.saida, rel));
+      try {
+        await img.webp({ quality: perfil.qualidade, effort: 4 }).toFile(path.join(this.saida, rel));
+      } catch (erro) {
+        avisos.push({
+          arquivo: ref.origem,
+          mensagem: `falhou ao converter (${erro.message.split('\n')[0]}) — foi ignorada.`,
+        });
+        return null;
+      }
       arquivos.push(rel);
       fontes.push(`/${rel.split(path.sep).join('/')} ${w}w`);
     }

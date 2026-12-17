@@ -265,6 +265,14 @@ fundo branco.
 
 ## Dúvidas comuns
 
+**Posso mover uma foto de pasta pelo site do GitHub?**
+Não. Renomear o caminho funciona para arquivo de texto, mas **destrói imagem**:
+o editor do site só lida com texto e grava a foto em branco, com 2 bytes. Para
+mudar uma foto de lugar, entre na pasta de destino, use **Add file → Upload
+files** para enviar a foto de novo, e só então apague a que estava no lugar
+antigo. O `npm run check` acusa como erro qualquer imagem que tenha ficado
+vazia desse jeito.
+
 **Posso jogar a foto direto do celular?**
 Pode. O site reduz e converte tudo sozinho. Só evite mandar dezenas de arquivos
 de 10 MB de uma vez, porque isso pesa no repositório.

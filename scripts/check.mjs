@@ -144,7 +144,17 @@ function conferirImagens(dir, recursivo = true) {
       }
       const ext = path.extname(entrada.name).toLowerCase();
       if (!EXT_IMAGEM.has(ext)) continue;
-      const mb = fs.statSync(completo).size / (1024 * 1024);
+      const bytes = fs.statSync(completo).size;
+      if (bytes < 1024) {
+        erro(
+          path.relative(RAIZ, completo),
+          `imagem vazia (${bytes} bytes). Acontece ao mover imagem pelo GitHub renomeando o caminho — ` +
+            'o editor do site só lida com texto. Apague o arquivo e envie a foto de novo por ' +
+            '"Add file > Upload files" já dentro da pasta de destino.'
+        );
+        continue;
+      }
+      const mb = bytes / (1024 * 1024);
       if (mb > LIMITE_MB) {
         alerta(
           path.relative(RAIZ, completo),
