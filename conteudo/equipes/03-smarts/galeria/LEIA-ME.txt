@@ -3,12 +3,19 @@ de uso de imagem assinada pelos responsáveis de cada criança que apareça
 reconhecível. O site é público. Na dúvida, prefira foto de conjunto, de costas,
 de longe, ou focada no robô e nas mãos.
 
-Qualquer imagem colocada aqui entra na galeria da equipe,
-em ordem alfabética do nome do arquivo.
+Jogar as fotos direto em galeria/ continua funcionando. Mas quando elas começam a se acumular, dá para separar por ocasião: cada subpasta de galeria/ vira um álbum, e o nome da pasta vira o título no site.
 
-Para controlar a ordem, comece o nome com um número:
-    01_pit.jpg
-    02_bancada.jpg
+galeria/
+├── 01_Final Nacional 2025/
+│   ├── premiacao.jpg
+│   └── torcida.jpg
+├── 02_Etapa Regional 2025/
+│   └── chegada.jpg
+└── Oficina/
+    ├── bancada.jpg
+    └── solda.jpg
+Vira três blocos na página, cada um com seu título e sua própria sequência quando se clica para ver em tela cheia — as setas andam dentro do álbum, não atravessam para o seguinte.
 
-O site reduz e converte as imagens sozinho, então pode jogar a foto
-original do celular aqui sem medo.
+O nome da pasta pode ter maiúsculas, acentos e espaços, exatamente como você quer que apareça. O 01_ do começo serve só para ordenar e não aparece.
+
+Fotos deixadas soltas na raiz de galeria/ continuam valendo: se houver álbuns, elas aparecem no fim, sob o título "Outras fotos".
