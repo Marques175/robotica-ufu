@@ -19,6 +19,3 @@ resolver, sem chegar à construção.
 
 Vale pelo exercício: é o momento em que a pesquisa deixa de ser sobre um bicho e
 passa a ser sobre engenharia.
-
-> Acrescente o que as alunas desenharam ou imaginaram para o robô — desenho,
-> esquema ou a lista de requisitos que elas levantaram.

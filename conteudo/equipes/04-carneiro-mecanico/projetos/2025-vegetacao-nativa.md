@@ -17,6 +17,3 @@ ideia de que a vegetação nativa só é preservada de verdade quando vale mais 
 pé do que derrubada, e pesquisou **espécies vegetais nativas com uso econômico**
 — quais poderiam ser aproveitadas, como cultivá-las de forma sustentável e que
 estratégias tornariam o plantio mais rápido e eficiente.
-
-> Complete com as espécies estudadas e a proposta da equipe. Este resumo foi
-> reconstruído a partir do artigo do projeto.

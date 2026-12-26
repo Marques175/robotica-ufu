@@ -100,7 +100,7 @@ esse mapa sozinho a partir das pastas (`scripts/lib/mapa.mjs`) e usa ele em trê
 lugares — a trilha no topo, a barra de baixo (`↑ Subir`, `◀`, `▶`, posição) e o
 painel com todos os tópicos, que abre no botão ☰ ou na tecla **M**.
 
-Atalhos de teclado: `←` e `→` andam na leitura, `↑` sobe um nível, `Esc` fecha o
+Atalhos de teclado: `←` e `→` andam na leitura, `Esc` fecha o
 painel.
 
 O zoom entre as páginas usa a **View Transitions API**: ao clicar num cartão de

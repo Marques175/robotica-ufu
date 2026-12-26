@@ -22,6 +22,3 @@ e dos riscos que ela representa para a biodiversidade, além de estratégias par
 conter sua expansão e possibilidades de controle.
 
 O trabalho rendeu o primeiro lugar em Mérito Científico na etapa regional.
-
-> Complete este texto com o que a equipe efetivamente pesquisou e propôs. O que
-> está aqui foi reconstruído a partir do artigo do projeto e é um ponto de partida.

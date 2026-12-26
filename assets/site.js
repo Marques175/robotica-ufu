@@ -84,7 +84,7 @@
   window.__fecharMapa = fechar;
 })();
 
-// Teclado: ← → andam na leitura, ↑ sobe um nível
+// Teclado: ← → andam na leitura (↑ e ↓ ficam livres para rolar a página)
 (() => {
   const barra = document.querySelector('.barra-nav');
   if (!barra) return;
@@ -97,9 +97,8 @@
     if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
     if (document.querySelector('.mapa.aberto')) return;
     if (document.querySelector('dialog.lente[open]')) return;
-    if (e.key === 'ArrowLeft') { e.preventDefault(); ir('.barra-nav__passos a:first-of-type'); }
-    if (e.key === 'ArrowRight') { e.preventDefault(); ir('.barra-nav__passos a:last-of-type'); }
-    if (e.key === 'ArrowUp') { e.preventDefault(); ir('.barra-nav__subir'); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); ir('.barra-nav__passos > :first-child'); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); ir('.barra-nav__passos > :last-child'); }
   });
 })();
 

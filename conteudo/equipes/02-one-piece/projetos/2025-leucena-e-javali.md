@@ -17,6 +17,3 @@ reproduz rápido demais para os predadores locais darem conta.
 
 A pesquisa tratou dos impactos de cada uma, das formas de dispersão e das
 estratégias possíveis de controle e erradicação nos ecossistemas afetados.
-
-> Complete com o que a equipe pesquisou e propôs. Este resumo foi reconstruído a
-> partir do artigo do projeto.

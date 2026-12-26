@@ -19,6 +19,3 @@ dispersão e das possibilidades de controle.
 
 O tema rendeu ainda outros dois trabalhos da equipe: um jogo educativo feito no
 Scratch e a concepção de um robô subaquático de monitoramento ambiental.
-
-> Complete com o conteúdo da pesquisa das alunas. Este resumo foi reconstruído a
-> partir dos artigos do projeto.

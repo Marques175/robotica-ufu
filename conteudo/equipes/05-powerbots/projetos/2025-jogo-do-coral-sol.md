@@ -20,6 +20,3 @@ erra.
 O trabalho virou um resumo apresentado na II Mostra Extensionista do IME/UFU,
 sob o título *Da pesquisa à extensão: o uso do Scratch para criar um jogo sobre
 o coral-sol no Torneio Brasil de Robótica*.
-
-> Se o jogo estiver publicado no site do Scratch, coloque o link aqui — vale
-> muito mais do que a descrição.

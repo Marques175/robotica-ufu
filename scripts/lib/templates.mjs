@@ -173,7 +173,7 @@ function barraNavegacao(ctx, no) {
       <span class="barra-nav__contador">${pos} / ${m.total}</span>
       ${botao(prox, 'barra-nav__passo', '▶', prox ? prox.curto : 'Fim da navegação')}
     </div>
-    <span class="barra-nav__dica">use ← → ↑</span>
+    <span class="barra-nav__dica">use ← →</span>
   </div>
 </nav>`;
 }
@@ -244,7 +244,6 @@ function rodape(ctx) {
     </div>
     <div class="rodape__nota">
       <span>${e(s.universidade)}</span>
-      <span>Para atualizar este site, edite a pasta da sua equipe em <code>conteudo/equipes/</code>.</span>
     </div>
   </div>
 </footer>`;
@@ -805,7 +804,7 @@ export function paginaNoticias(ctx) {
     ${
       ctx.noticias.length
         ? `<ul class="noticias">${ctx.noticias.map((n) => itemNoticia(ctx, n)).join('\n      ')}</ul>`
-        : `<p class="vazio">Nenhuma notícia publicada ainda. Crie um arquivo <code>AAAA-MM-DD-titulo.md</code> dentro de <code>noticias/</code> na pasta de uma equipe.</p>`
+        : `<p class="vazio">Nenhuma notícia publicada ainda.</p>`
     }
   </div>
 </section>
@@ -861,7 +860,7 @@ ${porEquipe
 ${
   !doProjeto.length && !porEquipe.length
     ? `<section class="secao" style="border-top:none"><div class="faixa">
-  <p class="vazio">Nenhum trabalho cadastrado ainda. Preencha <code>publicacoes:</code> em <code>conteudo/site.yml</code> ou no <code>equipe.yml</code> de uma equipe.</p>
+  <p class="vazio">Nenhum trabalho cadastrado ainda.</p>
 </div></section>`
     : ''
 }

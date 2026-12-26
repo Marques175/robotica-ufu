@@ -10,7 +10,7 @@
   --carta-2: #f8f9fb;
   --tinta: #101520;
   --tinta-2: #58616f;
-  --tinta-3: #838d9c;
+  --tinta-3: #5f6876;
   --linha: #dfe3e9;
   --linha-forte: #c6cdd7;
   --sombra: 0 1px 2px rgb(16 21 32 / 0.04), 0 8px 24px -12px rgb(16 21 32 / 0.18);
@@ -38,7 +38,7 @@
     --carta-2: #1b2230;
     --tinta: #e9edf3;
     --tinta-2: #9ba6b6;
-    --tinta-3: #788395;
+    --tinta-3: #8b96a7;
     --linha: #262f3c;
     --linha-forte: #374254;
     --sombra: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.6);
@@ -270,6 +270,9 @@ html[data-sentido] .equipes-grade .placa { animation: none !important; opacity: 
    ============================================================ */
 .secao { padding-block: clamp(2.5rem, 6vw, 4.25rem); border-top: 1px solid var(--linha); }
 .secao:first-of-type { border-top: none; }
+/* Ao pular para uma seção, o título para logo abaixo das barras fixas. */
+.secao[id] { scroll-margin-top: calc(var(--topo-barra) + var(--topo-trilha) + 24px); }
+#equipes { scroll-margin-top: calc(var(--topo-barra) + 1rem); }
 
 .secao__cabeca { margin-bottom: clamp(1.4rem, 3vw, 2.1rem); }
 .secao__cabeca h2 { font-size: clamp(1.5rem, 3.1vw, 2.15rem); font-weight: 700; font-stretch: 114%; }

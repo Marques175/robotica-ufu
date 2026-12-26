@@ -16,5 +16,3 @@ sustentável*.
 A Pão de Queijo pesquisou ações para aumentar a produtividade agrícola. Os
 estudantes trabalharam de forma colaborativa no levantamento e na redação do
 texto, com supervisão e revisão dos professores e graduandos responsáveis.
-
-> Complete com o conteúdo da pesquisa. Este resumo veio do artigo do projeto.

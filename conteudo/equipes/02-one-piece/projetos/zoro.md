@@ -22,6 +22,3 @@ Blockly Games.
 
 A cada edição o torneio propõe uma mesa nova, com missões diferentes, o que
 obriga a equipe a repensar montagem e estratégia do zero.
-
-> Acrescente aqui as decisões de projeto do Zoro: que anexos a equipe construiu,
-> que missões ele resolve e o que mudou entre uma temporada e outra.
