@@ -47,10 +47,5 @@ conquistas:
 publicacoes: []
 patrocinadores: 
   - nome: FAPEMIG
-    site: https://fapemig.br
-  - nome: PROEXC
-    site: https://www.proexc.ufu.br
-  - nome: IME
-    site: https://www.ime.ufu.br
-  - nome: UFU
-    site: https://ufu.br
+    site: "https://fapemig.br"
+ 
