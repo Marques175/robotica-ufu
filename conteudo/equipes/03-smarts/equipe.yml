@@ -45,4 +45,12 @@ conquistas:
     resultado: 6º lugar (Middle 1, entre 13 equipes)
 
 publicacoes: []
-patrocinadores: []
+patrocinadores: 
+  - nome: FAPEMIG
+    site: https://fapemig.br
+  - nome: PROEXC
+    site: https://www.proexc.ufu.br
+  - nome: IME
+    site: https://www.ime.ufu.br
+  - nome: UFU
+    site: https://ufu.br
