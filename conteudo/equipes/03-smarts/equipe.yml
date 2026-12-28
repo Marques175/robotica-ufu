@@ -48,4 +48,8 @@ publicacoes: []
 patrocinadores: 
   - nome: FAPEMIG
     site: "https://fapemig.br"
+  - nome: IME
+    site: "https://www.ime.ufu.br"
+  - nome: UFU
+    site: "https://ufu.br"
  
