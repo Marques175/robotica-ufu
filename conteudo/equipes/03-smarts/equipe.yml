@@ -50,8 +50,14 @@ conquistas:
     evento: Torneio Brasil de Robótica — etapa nacional
     local: Curitiba, PR
     resultado: 4º lugar no Desafio Prático (Middle 1) — 373 pontos 
-
 publicacoes: []
+cadernos:
+  - nome: Mérito Científico
+    link: "https://example.com/smarts/merito-cientifico"
+  - nome: Organização e Método
+    link: "https://example.com/smarts/organizacao-e-metodo"
+  - nome: Tecnologia e Engenharia
+    link: "https://example.com/smarts/tecnologia-e-engenharia"
 patrocinadores: 
   - nome: FAPEMIG
     site: "https://fapemig.br"
