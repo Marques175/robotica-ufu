@@ -561,7 +561,7 @@ export function paginaEquipe(ctx, eq) {
     <div class="painel painel--destaque">
       <div class="secao__cabeca">
         <h2 style="font-size:1.5rem">Cadernos da equipe</h2>
-        <p>Os documentos que a ${e(eq.nome)} entrega em cada dimensão avaliada no torneio.</p>
+        <p>Os documentos que a ${e(eq.nome)} entrega para os jurados do torneio.</p>
       </div>
       <div class="cadernos">
         ${eq.cadernos.map((c) => cartaoCaderno(ctx, c)).join('\n        ')}
