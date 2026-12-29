@@ -46,6 +46,8 @@ longe ou focada no robô e nas mãos.
 | (aqui na raiz) | \`capa.jpg\` | foto de fundo do topo da página |
 | \`supervisao/\` | foto de cada **adulto**, \`Nome Sobrenome - Função.jpg\` | a lista de quem acompanha |
 | \`projetos/\` | um \`.md\` por robô ou pesquisa + fotos com o mesmo nome | as páginas dos projetos |
+| \`registros/\` | um \`.md\` por acontecimento da temporada | os cartões de Registros |
+| \`cadernos/\` | a capa de cada caderno do torneio | a faixa Cadernos da equipe |
 | \`noticias/\` | \`AAAA-MM-DD-titulo.md\` + foto com o mesmo nome | os posts da equipe |
 | \`galeria/\` | fotos autorizadas | a galeria da equipe |
 | \`publicacoes/\` | PDFs de artigos e resumos | a lista de publicações |
@@ -137,6 +139,14 @@ publicacoes: []
 #     link: https://doi.org/exemplo
 #     arquivo: controle-sumo.pdf
 
+# Cadernos entregues no Torneio Brasil de Robotica. As capas vao na pasta cadernos/.
+cadernos: []
+# cadernos:
+#   - nome: Merito Cientifico
+#     link: https://link-do-documento
+#   - nome: Organizacao e Metodo
+#     arquivo: organizacao.pdf
+
 # Os logos ficam em patrocinadores/. Aqui voce so acrescenta o link do site.
 patrocinadores: []
 # patrocinadores:
@@ -216,6 +226,59 @@ Dentro do arquivo:
 
 A foto do post usa o mesmo nome do arquivo:
     2026-03-10-vitoria-na-winter-challenge.jpg
+`,
+  registros: `O diário da equipe na temporada: eventos, visitas técnicas,
+competições, reuniões, treinos.
+
+Um arquivo .md por acontecimento. Comece copiando este modelo:
+
+    ---
+    titulo: Visita à usina hidrelétrica
+    tipo: Visita técnica
+    data: 2027-03-14
+    resumo: Uma frase que aparece no cartão, sem precisar abrir.
+    ---
+
+    Texto mais longo, opcional. Quando existe, o cartão ganha
+    um "Ler mais" que abre aqui.
+
+O campo "tipo" é livre: Evento, Visita técnica, Competição,
+Competição interna, Reunião, Treino, Diário de bordo.
+
+A foto usa o mesmo nome do arquivo .md:
+    2027-03-14-visita-usina.md
+    2027-03-14-visita-usina.jpg
+
+PARA SEPARAR POR TEMPORADA, crie subpastas. O nome da pasta vira
+o título, e a temporada mais recente aparece primeiro:
+
+    Temporada 2027/2027-03-14-visita-usina.md
+    Temporada 2026/2026-09-12-infooweek.md
+
+Arquivos soltos aqui na raiz aparecem antes das temporadas.
+
+Vale o mesmo cuidado da galeria: o site é público e os integrantes
+são crianças e adolescentes. Só publique foto com autorização.
+`,
+  cadernos: `Capas dos cadernos que a equipe entrega no Torneio Brasil
+de Robótica — um arquivo de imagem por caderno.
+
+O nome do arquivo tem que ser igual ao nome do caderno no equipe.yml:
+
+    Mérito Científico.jpg
+    Organização e Método.jpg
+    Tecnologia e Engenharia.jpg
+
+E no equipe.yml:
+
+    cadernos:
+      - nome: Mérito Científico
+        link: https://link-do-documento
+      - nome: Organização e Método
+        arquivo: organizacao.pdf
+
+Use "link:" para documento na nuvem (Drive, por exemplo) ou
+"arquivo:" para um PDF colocado aqui nesta pasta.
 `,
   galeria: `ANTES DE SUBIR QUALQUER FOTO: confirme que a escola tem a autorização
 de uso de imagem assinada pelos responsáveis de cada criança que apareça

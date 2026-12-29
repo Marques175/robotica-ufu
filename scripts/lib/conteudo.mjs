@@ -415,6 +415,124 @@ function lerGaleria(dirEquipe, nomeEquipe) {
   return albuns;
 }
 
+// ------------------------------------------------- registros da temporada
+
+/**
+ * O diario da equipe: eventos, visitas, competicoes, reunioes.
+ *
+ *   registros/infooweek.md                      -> temporada atual, sem titulo
+ *   registros/Temporada 2027/infooweek.md       -> agrupado por temporada
+ *
+ * Cada .md tem titulo, tipo, data e resumo no cabecalho. O texto abaixo do
+ * cabecalho e opcional: quando existe, o cartao ganha um "Ler mais".
+ * A foto segue a mesma regra dos projetos: mesmo nome do arquivo .md.
+ */
+function lerRegistros(dirEquipe, equipe) {
+  const dir = path.join(dirEquipe, 'registros');
+
+  const lerPasta = (pasta) =>
+    listarArquivos(pasta, new Set(['.md']))
+      .map(({ nome, caminho }) => {
+        const base = path.basename(nome, '.md');
+        const { dados, corpo } = lerMarkdown(caminho);
+        const porNome = base.match(/^(\d{4}-\d{2}-\d{2})[-_ ]?(.*)$/);
+        const data = normalizarData(dados.data || (porNome ? porNome[1] : null));
+        const titulo =
+          dados.titulo || primeiraLinhaTitulo(corpo) || semPrefixoOrdem(porNome ? porNome[2] : base).replace(/[-_]+/g, ' ');
+        const texto = removerTituloRepetido(corpo, titulo).trim();
+        return {
+          slug: slug(dados.slug || titulo || base),
+          arquivo: caminho,
+          titulo,
+          tipo: dados.tipo || dados.categoria || '',
+          data,
+          dataISO: dataISO(data),
+          dataTexto: dataPorExtenso(data),
+          resumo: dados.resumo || primeiroParagrafo(corpo, 200),
+          corpoHtml: texto ? marked.parse(texto) : '',
+          prefixo: ordemDoPrefixo(nome),
+          imagens: imagensDoItem(pasta, base).map(({ caminho: c }) => imagemRef(c, titulo)),
+        };
+      })
+      .sort((a, b) => {
+        if (a.prefixo !== b.prefixo) return a.prefixo - b.prefixo;
+        const da = a.data?.valueOf() ?? 0;
+        const db = b.data?.valueOf() ?? 0;
+        if (da !== db) return db - da;
+        return a.titulo.localeCompare(b.titulo, 'pt-BR');
+      });
+
+  // Temporadas mais recentes primeiro; o prefixo numerico, se houver, manda.
+  const temporadas = listar(dir)
+    .filter((entrada) => entrada.isDirectory())
+    .map((entrada) => {
+      const titulo = semPrefixoOrdem(entrada.name).replace(/[_]+/g, ' ').trim();
+      return {
+        slug: slug(titulo) || 'temporada',
+        titulo,
+        ordem: ordemDoPrefixo(entrada.name),
+        itens: lerPasta(path.join(dir, entrada.name)),
+      };
+    })
+    .filter((t) => t.itens.length)
+    .sort((a, b) => {
+      if (a.ordem !== b.ordem) return a.ordem - b.ordem;
+      return b.titulo.localeCompare(a.titulo, 'pt-BR', { numeric: true });
+    });
+
+  const soltos = lerPasta(dir);
+  if (soltos.length) {
+    temporadas.unshift({ slug: 'registros', titulo: '', ordem: -1, itens: soltos });
+  }
+
+  for (const t of temporadas) for (const item of t.itens) item.equipe = equipe.slug;
+  return temporadas;
+}
+
+// ------------------------------------------------------ cadernos do torneio
+
+/**
+ * Os cadernos que a equipe entrega no Torneio Brasil de Robotica.
+ * Vem de "cadernos:" no equipe.yml; cada um aponta para um link ou para um
+ * PDF da pasta cadernos/. A capa e uma imagem dessa pasta com o mesmo nome.
+ */
+function lerCadernos(ficha, dirEquipe, fichaPath) {
+  const lista = Array.isArray(ficha.cadernos) ? ficha.cadernos : [];
+  if (ficha.cadernos && !Array.isArray(ficha.cadernos)) {
+    avisar(fichaPath, 'campo "cadernos" deve ser uma lista (cada linha comecando com "- ") — ignorado');
+  }
+  if (!lista.length) return [];
+
+  const dir = path.join(dirEquipe, 'cadernos');
+  const imagens = listarImagens(dir);
+  const pdfs = listarArquivos(dir, EXT_DOC);
+
+  return lista
+    .map((c) => {
+      const nome = typeof c === 'string' ? c : c?.nome || c?.titulo || '';
+      if (!nome) return null;
+      const alvo = slug(nome);
+      const capa = imagens.find(({ nome: n }) => slug(path.basename(n, path.extname(n))) === alvo);
+
+      let arquivo = null;
+      const apontado = typeof c === 'object' ? c.arquivo : null;
+      if (apontado) {
+        const esperado = slug(path.basename(String(apontado), path.extname(String(apontado))));
+        arquivo = pdfs.find(({ nome: n }) => slug(path.basename(n, path.extname(n))) === esperado) ?? null;
+        if (!arquivo) avisar(fichaPath, `caderno "${nome}" aponta para "${apontado}", que nao esta na pasta cadernos/`);
+      } else {
+        arquivo = pdfs.find(({ nome: n }) => slug(path.basename(n, path.extname(n))) === alvo) ?? null;
+      }
+
+      const link = typeof c === 'object' ? c.link || c.url || '' : '';
+      if (!link && !arquivo) {
+        avisar(fichaPath, `caderno "${nome}" nao tem "link:" nem um PDF em cadernos/ — vai aparecer sem botao`);
+      }
+      return { nome, descricao: (typeof c === 'object' && c.descricao) || '', link, arquivo, capa: capa ? imagemRef(capa.caminho, nome) : null };
+    })
+    .filter(Boolean);
+}
+
 // ----------------------------------------------------------------- equipe
 
 function lerEquipe(dirEquipe) {
@@ -451,6 +569,7 @@ function lerEquipe(dirEquipe) {
     estudantes: lerEstudantes(ficha),
     conquistas: lerConquistas(ficha, fichaPath),
     publicacoes: lerPublicacoes(ficha, dirEquipe, fichaPath),
+    cadernos: lerCadernos(ficha, dirEquipe, fichaPath),
     patrocinadores: lerPatrocinadores(ficha, dirEquipe),
     galeria: lerGaleria(dirEquipe, nome),
     ordem: ficha.ordem ?? null,
@@ -459,12 +578,14 @@ function lerEquipe(dirEquipe) {
   };
 
   equipe.projetos = lerProjetos(dirEquipe, s);
+  equipe.registros = lerRegistros(dirEquipe, equipe);
   equipe.noticias = lerNoticias(dirEquipe, equipe);
   equipe.vazia =
     !equipe.descricaoHtml &&
     equipe.supervisao.length === 0 &&
     equipe.projetos.length === 0 &&
     equipe.noticias.length === 0 &&
+    equipe.registros.length === 0 &&
     equipe.galeria.length === 0 &&
     equipe.conquistas.length === 0;
 

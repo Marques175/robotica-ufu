@@ -56,6 +56,13 @@ export async function construir({ rascunho = false, silencioso = false } = {}) {
     for (const m of eq.supervisao) m.fotoPronta = await midia.preparar(m.foto, 'retrato');
     for (const p of eq.projetos) p.imagensProntas = await midia.prepararLista(p.imagens, 'foto');
     for (const n of eq.noticias) n.imagensProntas = await midia.prepararLista(n.imagens, 'foto');
+    for (const temporada of eq.registros) {
+      for (const item of temporada.itens) item.imagensProntas = await midia.prepararLista(item.imagens, 'foto');
+    }
+    for (const caderno of eq.cadernos) {
+      caderno.capaPronta = await midia.preparar(caderno.capa, 'foto');
+      caderno.arquivoUrl = caderno.arquivo ? midia.copiarArquivo(caderno.arquivo.caminho, caderno.nome) : null;
+    }
     for (const p of eq.publicacoes) {
       p.arquivoUrl = p.arquivo ? midia.copiarArquivo(p.arquivo.caminho, p.titulo) : null;
     }

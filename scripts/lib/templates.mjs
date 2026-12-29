@@ -532,6 +532,45 @@ export function paginaEquipe(ctx, eq) {
 </section>`);
   }
 
+  if (eq.registros?.length) {
+    ancoras.push(['registros', 'Registros']);
+    secoes.push(`<section class="secao" id="registros">
+  <div class="faixa">
+    <div class="secao__cabeca">
+      <h2>Registros da equipe</h2>
+      <p>O que a equipe fez ao longo da temporada: eventos, visitas, treinos e competições.</p>
+    </div>
+    ${eq.registros
+      .map(
+        (temporada) => `<div class="temporada">
+      ${temporada.titulo ? `<h3 class="temporada__titulo">${e(temporada.titulo)}</h3>` : ''}
+      <div class="registros-grade">
+        ${temporada.itens.map((item) => cartaoRegistro(ctx, item)).join('\n        ')}
+      </div>
+    </div>`
+      )
+      .join('\n    ')}
+  </div>
+</section>`);
+  }
+
+  if (eq.cadernos?.length) {
+    ancoras.push(['cadernos', 'Cadernos']);
+    secoes.push(`<section class="secao" id="cadernos">
+  <div class="faixa">
+    <div class="painel painel--destaque">
+      <div class="secao__cabeca">
+        <h2 style="font-size:1.5rem">Cadernos da equipe</h2>
+        <p>Os documentos que a ${e(eq.nome)} entrega em cada dimensão avaliada no torneio.</p>
+      </div>
+      <div class="cadernos">
+        ${eq.cadernos.map((c) => cartaoCaderno(ctx, c)).join('\n        ')}
+      </div>
+    </div>
+  </div>
+</section>`);
+  }
+
   if (eq.galeriaPronta?.length) {
     ancoras.push(['galeria', 'Galeria']);
     secoes.push(`<section class="secao" id="galeria">
@@ -640,6 +679,58 @@ function cartaoProjeto(ctx, p) {
           ${p.resumo ? `<span class="projeto__resumo">${e(p.resumo)}</span>` : ''}
         </span>
       </a>`;
+}
+
+/** Um acontecimento da temporada: foto, categoria, título e resumo. */
+function cartaoRegistro(ctx, item) {
+  const meta = [];
+  if (item.dataTexto) meta.push(`<time datetime="${e(item.dataISO)}">${e(item.dataTexto)}</time>`);
+
+  return `<article class="registro">
+          ${
+            item.imagensProntas?.[0]
+              ? img(ctx, item.imagensProntas[0], {
+                  sizes: '(max-width: 700px) 100vw, 380px',
+                  classe: 'registro__foto',
+                })
+              : '<span class="projeto__vazio registro__foto" aria-hidden="true"></span>'
+          }
+          <div class="registro__corpo">
+            ${item.tipo ? `<p class="registro__tipo">${e(item.tipo)}</p>` : ''}
+            <h4 class="registro__titulo">${e(item.titulo)}</h4>
+            ${meta.length ? `<p class="registro__meta">${meta.join('')}</p>` : ''}
+            ${item.resumo ? `<p class="registro__resumo">${e(item.resumo)}</p>` : ''}
+            ${
+              item.corpoHtml
+                ? `<details class="registro__mais">
+              <summary>Ler mais</summary>
+              <div class="prosa">${item.corpoHtml}</div>
+            </details>`
+                : ''
+            }
+          </div>
+        </article>`;
+}
+
+/** Um caderno do torneio: capa, nome e o botão que abre o documento. */
+function cartaoCaderno(ctx, c) {
+  const destino = c.arquivoUrl ? u(ctx, c.arquivoUrl) : c.link;
+  const capa = c.capaPronta
+    ? img(ctx, c.capaPronta, { sizes: '(max-width: 700px) 100vw, 320px', classe: 'caderno__capa', alt: '' })
+    : '<span class="projeto__vazio caderno__capa" aria-hidden="true"></span>';
+
+  return `<div class="caderno">
+          ${capa}
+          <div class="caderno__rodape">
+            <span class="caderno__nome">${e(c.nome)}</span>
+            ${
+              destino
+                ? `<a class="botao botao--vazado caderno__botao" href="${e(destino)}"${externo(destino)}>Caderno <span aria-hidden="true">↗</span><span class="oculto-visual"> da ${e(c.nome)}</span></a>`
+                : ''
+            }
+          </div>
+          ${c.descricao ? `<p class="caderno__texto">${e(c.descricao)}</p>` : ''}
+        </div>`;
 }
 
 function cartaoPessoa(ctx, m) {

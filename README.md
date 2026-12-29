@@ -68,6 +68,8 @@ conteudo/
         ├── supervisao/          "Nome Sobrenome - Função.jpg" (só adultos)
         ├── projetos/            "zoro.md" + "zoro.jpg" → robô ou pesquisa
         ├── noticias/            "2026-03-10-titulo.md" → post
+        ├── registros/           diário da temporada; subpasta = temporada
+        ├── cadernos/            capas dos cadernos do TBR
         ├── galeria/             fotos autorizadas → galeria
         │   └── Final Nacional/   cada subpasta vira um álbum com título
         ├── publicacoes/         PDFs de artigos e resumos
@@ -82,6 +84,7 @@ As regras em uma frase cada:
   dele; `zoro-2.jpg`, `zoro-3.jpg` entram na galeria daquele projeto.
 - **Prefixo numérico só ordena.** `03_Fulana de Tal - Professora.jpg` aparece
   como "Fulana de Tal"; o `03_` serve para controlar a ordem.
+- **Subpasta de `registros/` vira temporada**, a mais recente primeiro.
 - **Subpasta de `galeria/` vira álbum.** O nome da pasta é o título; fotos
   soltas na raiz continuam valendo e vão para o fim.
 - **Seção sem conteúdo não aparece.** Uma equipe sem galeria simplesmente não

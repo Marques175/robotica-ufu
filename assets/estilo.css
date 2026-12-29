@@ -480,6 +480,81 @@ html[data-sentido] .equipes-grade .placa { animation: none !important; opacity: 
 .trabalhos a { color: color-mix(in oklab, var(--equipe) 80%, var(--tinta)); font-weight: 560; }
 
 /* ============================================================
+   Registros da temporada
+   ============================================================ */
+.temporada + .temporada { margin-top: 2.5rem; }
+.temporada__titulo {
+  font-size: 1.0625rem; font-weight: 640; margin-bottom: 1rem; color: var(--tinta);
+}
+.temporada__titulo::before {
+  content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 2px;
+  background: var(--equipe); margin-right: 0.5rem; vertical-align: 1px;
+}
+
+.registros-grade {
+  display: grid; gap: 1.1rem; align-items: start;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+}
+
+.registro {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--carta); border: 1px solid var(--linha);
+  border-radius: var(--raio); box-shadow: var(--sombra);
+}
+.registro__foto { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--carta-2); }
+.registro__corpo { padding: 1rem 1.15rem 1.15rem; }
+.registro__tipo {
+  margin: 0 0 0.3rem; font-size: 0.8125rem; font-weight: 600;
+  color: color-mix(in oklab, var(--equipe) 70%, var(--tinta));
+}
+.registro__titulo {
+  margin: 0; font-size: 1.125rem; font-weight: 660; font-stretch: 110%;
+  letter-spacing: -0.02em; line-height: 1.25;
+}
+.registro__meta { margin: 0.3rem 0 0; font-size: 0.8125rem; color: var(--tinta-3); font-weight: 520; }
+.registro__resumo { margin: 0.55rem 0 0; font-size: 0.9375rem; color: var(--tinta-2); line-height: 1.5; }
+
+.registro__mais { margin-top: 0.75rem; }
+.registro__mais summary {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  font-size: 0.875rem; font-weight: 560; cursor: pointer; list-style: none;
+  color: color-mix(in oklab, var(--equipe) 70%, var(--tinta));
+}
+.registro__mais summary::-webkit-details-marker { display: none; }
+.registro__mais summary::after {
+  content: ""; width: 7px; height: 7px; margin-left: 0.1rem;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translate(-2px, -2px); transition: transform 0.18s ease;
+}
+.registro__mais[open] summary::after { transform: rotate(-135deg) translate(-2px, -2px); }
+.registro__mais summary:hover { text-decoration: underline; }
+.registro__mais .prosa { margin-top: 0.7rem; font-size: 0.9375rem; color: var(--tinta-2); }
+@media (prefers-reduced-motion: reduce) { .registro__mais summary::after { transition: none; } }
+
+/* ============================================================
+   Cadernos do torneio
+   ============================================================ */
+.painel--destaque { border-color: color-mix(in oklab, var(--equipe) 45%, var(--linha)); padding: 1.5rem 1.6rem 1.7rem; }
+.painel--destaque .secao__cabeca { margin-bottom: 1.25rem; }
+
+.cadernos {
+  display: grid; gap: 1rem; align-items: start;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
+.caderno {
+  background: var(--carta-2); border: 1px solid var(--linha);
+  border-radius: var(--raio); overflow: hidden;
+}
+.caderno__capa { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--carta-2); }
+.caderno__rodape {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
+  padding: 0.85rem 0.95rem;
+}
+.caderno__nome { font-size: 0.96875rem; font-weight: 620; line-height: 1.25; }
+.caderno__botao { padding: 0.38rem 0.85rem; font-size: 0.875rem; white-space: nowrap; }
+.caderno__texto { margin: 0 0.95rem 0.95rem; font-size: 0.875rem; color: var(--tinta-2); line-height: 1.5; }
+
+/* ============================================================
    Galeria
    ============================================================ */
 .album + .album { margin-top: 2.25rem; }

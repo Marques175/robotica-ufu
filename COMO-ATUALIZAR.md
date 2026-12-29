@@ -58,6 +58,8 @@ lema: "Robótica: a arte de errar rápido"
 | `supervisao/` | `Nome Sobrenome - Função.jpg` (só adultos) | ficha de quem acompanha |
 | `projetos/` | `zoro.md` + `zoro.jpg` | página do robô ou da pesquisa |
 | `noticias/` | `2026-03-10-titulo.md` | post na lista de notícias |
+| `registros/` | `2027-03-14-visita.md` + foto do mesmo nome | cartão em Registros da equipe |
+| `cadernos/` | a capa de cada caderno do torneio | faixa Cadernos da equipe |
 | `galeria/` | fotos autorizadas | galeria da equipe |
 | `galeria/Nome do álbum/` | fotos daquela ocasião | um bloco com título próprio |
 | `publicacoes/` | PDFs | lista de publicações |
@@ -170,6 +172,71 @@ O texto do post vai aqui.
 
 A foto do post usa o mesmo nome do arquivo:
 `2026-07-20-classificacao-para-a-etapa-nacional.jpg`.
+
+### Registrar o que a equipe fez na temporada
+
+A pasta `registros/` é o diário da equipe: evento na escola, visita técnica,
+competição, treino, reunião. Cada acontecimento é um arquivo `.md`, e vira um
+cartão com foto, categoria, data e resumo — que expande se você escrever mais.
+
+Crie `registros/2027-03-14-visita-usina.md`:
+
+```markdown
+---
+titulo: Visita à usina hidrelétrica
+tipo: Visita técnica
+data: 2027-03-14
+resumo: A turma conheceu de perto o funcionamento de uma usina.
+---
+
+Esta parte é opcional. Quando existe, o cartão ganha um "Ler mais"
+que abre o texto completo ali mesmo, sem sair da página.
+```
+
+O `tipo` é livre e aparece em destaque, na cor da equipe. Use o que fizer
+sentido: Evento, Visita técnica, Competição, Competição interna, Reunião,
+Treino, Diário de bordo.
+
+A foto segue a regra de sempre — mesmo nome do arquivo `.md`:
+`2027-03-14-visita-usina.jpg`.
+
+**Para separar por temporada**, crie subpastas, igual aos álbuns da galeria:
+
+```
+registros/
+├── Temporada 2027/
+│   ├── 2027-03-14-visita-usina.md
+│   └── 2027-03-14-visita-usina.jpg
+└── Temporada 2026/
+    └── 2026-09-12-infooweek.md
+```
+
+O nome da pasta vira o título, e a temporada mais recente aparece primeiro.
+Dentro de cada uma, o mais recente vem antes.
+
+### Publicar os cadernos do torneio
+
+Os cadernos que a equipe entrega no TBR ganham uma faixa própria na página,
+com a capa de cada um e um botão que abre o documento.
+
+No `equipe.yml`:
+
+```yaml
+cadernos:
+  - nome: Mérito Científico
+    link: https://link-do-documento-na-nuvem
+  - nome: Organização e Método
+    arquivo: organizacao.pdf
+  - nome: Tecnologia e Engenharia
+    link: https://link-do-documento-na-nuvem
+```
+
+Use `link:` quando o caderno estiver no Drive ou em outro serviço, e `arquivo:`
+quando for um PDF que você vai guardar na pasta `cadernos/` da equipe.
+
+A capa de cada um é uma imagem nessa mesma pasta, **com exatamente o mesmo nome
+do caderno**: `cadernos/Mérito Científico.jpg`. Sem capa, aparece o fundo
+listrado da cor da equipe.
 
 ### Separar a galeria em álbuns
 
